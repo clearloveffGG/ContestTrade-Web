@@ -1,0 +1,11 @@
+{
+    "agent_name": "sina_summary_agent",
+    "trigger_time": "2025-09-01 10:36:09",
+    "source_list": [
+        "data_source.sina_news_crawl.SinaNewsCrawl"
+    ],
+    "bias_goal": "",
+    "context_string": "Documents:\n\n\nDocuments:\n\n\nDocuments:\n\n\nDocuments:\n\n\nDocuments:\n\n\nDocuments:\n",
+    "references": [],
+    "batch_summaries": []
+}

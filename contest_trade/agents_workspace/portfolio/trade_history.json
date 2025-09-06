@@ -1,0 +1,24 @@
+[
+  {
+    "trade_id": "abad44dc",
+    "position_id": "272df2dc",
+    "action": "BUY",
+    "symbol": "688256.SH",
+    "symbol_name": "寒武纪",
+    "price": 1000.0,
+    "quantity": 10,
+    "date": "2025-08-27T15:18:15.000344",
+    "reason": "基于ContestTrade推荐，概率: 85%, 主要理由: 寒武纪-U今日成交额达100亿元，股价午后一度超越贵州茅台成为A股“股王”，显示极高的市场关注度和资"
+  },
+  {
+    "trade_id": "a3c89c3d",
+    "position_id": "feab959f",
+    "action": "BUY",
+    "symbol": "603986.SH",
+    "symbol_name": "兆易创新",
+    "price": 1000.0,
+    "quantity": 10,
+    "date": "2025-08-27T15:18:26.483437",
+    "reason": "基于ContestTrade推荐，概率: 75%, 主要理由: 兆易创新获机构净买入17.99亿元，显示大资金介入，换手率9.4%和涨跌幅2.74%表明活跃度较高。"
+  }
+]

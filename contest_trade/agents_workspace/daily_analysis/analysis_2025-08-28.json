@@ -1,0 +1,46 @@
+{
+  "date": "2025-08-28",
+  "total_positions": 2,
+  "analyses": [
+    {
+      "position_id": "272df2dc",
+      "symbol": "688256.SH",
+      "symbol_name": "寒武纪",
+      "current_price": 1000.0,
+      "buy_price": 1000.0,
+      "return_rate": 0.0,
+      "unrealized_pnl": 0.0,
+      "technical_score": 0.0,
+      "fundamental_score": 0.0,
+      "news_sentiment_score": 0.0,
+      "overall_score": 0.0,
+      "analysis_summary": "当前收益率 +0.00%，持续观察中",
+      "risk_factors": [],
+      "positive_factors": [],
+      "analysis_date": "2025-08-28"
+    },
+    {
+      "position_id": "feab959f",
+      "symbol": "603986.SH",
+      "symbol_name": "兆易创新",
+      "current_price": 1000.0,
+      "buy_price": 1000.0,
+      "return_rate": 0.0,
+      "unrealized_pnl": 0.0,
+      "technical_score": 0.0,
+      "fundamental_score": 0.0,
+      "news_sentiment_score": 0.0,
+      "overall_score": 0.0,
+      "analysis_summary": "当前收益率 +0.00%，持续观察中",
+      "risk_factors": [],
+      "positive_factors": [],
+      "analysis_date": "2025-08-28"
+    }
+  ],
+  "sell_signals": [],
+  "summary": {
+    "total_unrealized_pnl": 0.0,
+    "avg_return_rate": 0.0,
+    "urgent_signals_count": 0
+  }
+}

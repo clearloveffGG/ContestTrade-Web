@@ -1,0 +1,101 @@
+#YOUR_TUSHARE_KEY
+tushare_key: "" 
+
+#YOUR_BOCHA_KEY
+bocha_key: "" 
+
+#YOUR_SERP_KEY
+serp_key: "" 
+
+#YOUR_FMP_KEY
+fmp_key: "" 
+
+#YOUR_FINNHUB_KEY
+finnhub_key: "" 
+
+
+llm:
+  base_url: "https://api.deepseek.com"
+  #YOUR_DEEPSEEK_API_KEY
+  api_key: "sk-c723e9026bbc41d5830cbfa3bdd8ae4c" 
+  model_name: "deepseek-chat"
+
+llm_thinking:
+  base_url: "https://api.deepseek.com"
+  #YOUR_DEEPSEEK_API_KEY
+  api_key: "sk-c723e9026bbc41d5830cbfa3bdd8ae4c" 
+  model_name: "deepseek-reasoner"
+
+vlm:
+  base_url: "https://open.bigmodel.cn/api/paas/v4"
+  #YOUR_ZHIPU_API_KEY
+  api_key: "131fd3ad23054f70a7a4bb994716f342.qTtNuHUfa1m4XX6m" 
+  model_name: "glm-4.5v"
+
+
+
+data_agents_config:
+  - agent_name: "sina_summary_agent"
+    data_source_list: 
+      - "data_source.sina_news_crawl.SinaNewsCrawl"
+  - agent_name: "thx_summary_agent"
+    data_source_list: 
+      - "data_source.thx_news_crawl.ThxNewsCrawl"
+  - agent_name: "price_market_agent"
+    data_source_list: 
+      - "data_source.price_market_akshare.PriceMarketAkshare"
+  - agent_name: "hot_money_agent"
+    data_source_list: 
+      - "data_source.hot_money_akshare.HotMoneyAkshare"
+
+research_agent_config:
+  belief_list_path: "config/belief_list.json"
+  max_react_step: 10
+  output_language: "中文"
+  tools:
+    - "tools.stock_symbol_search_akshare.stock_symbol_search"
+    - "tools.stock_selector_akshare.stock_selector"
+    - "tools.corp_info_akshare.company_financial_info"
+    - "tools.price_info_akshare.price_info"
+    - "tools.search_web.search_web"
+    - "tools.stock_summary_akshare.stock_summary"
+    - "tools.final_report.final_report"
+
+# Tushare配套配置如下，请自行设置
+# The configuration for Tushare is as follows, please set it up yourself.
+
+# data_agents_config:
+#   - agent_name: "thx_summary_agent"
+#     data_source_list: 
+#       - "data_source.thx_news_crawl.ThxNewsCrawl"
+#   - agent_name: "sina_summary_agent"
+#     data_source_list: 
+#       - "data_source.sina_news_crawl.SinaNewsCrawl"
+#   - agent_name: "price_market_agent"
+#     data_source_list: 
+#       - "data_source.price_market.PriceMarket"
+#   - agent_name: "hot_money_agent"
+#     data_source_list: 
+#       - "data_source.hot_money.HotMoney"
+
+# research_agent_config:
+#   belief_list_path: "config/belief_list.json"
+#   max_react_step: 10
+#   output_language: "中文"
+#   tools:
+#     - "tools.stock_symbol_search.stock_symbol_search"
+#     - "tools.stock_selector.stock_selector"
+#     - "tools.corp_info.company_financial_info"
+#     - "tools.price_info.price_info"
+#     - "tools.search_web.search_web"
+#     - "tools.stock_summary.stock_summary"
+#     - "tools.final_report.final_report"
+
+system_language: "中文"
+
+researcher_contest_config:
+  contest_mode: False
+  judger_config: llm
+  num_judgers: 3
+  window_m: 3
+  window_n: 3

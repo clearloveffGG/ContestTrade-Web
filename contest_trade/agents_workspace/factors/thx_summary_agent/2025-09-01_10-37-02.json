@@ -1,0 +1,11 @@
+{
+    "agent_name": "thx_summary_agent",
+    "trigger_time": "2025-09-01 10:37:02",
+    "source_list": [
+        "data_source.thx_news_crawl.ThxNewsCrawl"
+    ],
+    "bias_goal": "",
+    "context_string": "Documents:\n\n\nDocuments:\n\n\nDocuments:\n\n\nDocuments:\n\n\nDocuments:\n\n\nDocuments:\n",
+    "references": [],
+    "batch_summaries": []
+}

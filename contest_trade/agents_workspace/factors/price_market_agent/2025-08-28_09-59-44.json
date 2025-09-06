@@ -1,0 +1,17 @@
+{
+    "agent_name": "price_market_agent",
+    "trigger_time": "2025-08-28 09:59:44",
+    "source_list": [
+        "data_source.price_market_akshare.PriceMarketAkshare"
+    ],
+    "bias_goal": "",
+    "context_string": "Documents:\nTitle: 20250827:市场宏观数据汇总\nPublish Time: 2025-08-28 09:59:44\nContent: \n<|begin_of_box|># 20250827 A股市场宏观分析报告\n\n\n### 一、三大指数收盘概况  \n20250827\n",
+    "references": [],
+    "batch_summaries": [
+        {
+            "batch_id": 1,
+            "summary": "Title: 20250827:市场宏观数据汇总\nPublish Time: 2025-08-28 09:59:44\nContent: \n<|begin_of_box|># 20250827 A股市场宏观分析报告\n\n\n### 一、三大指数收盘概况  \n20250827\n",
+            "references": []
+        }
+    ]
+}

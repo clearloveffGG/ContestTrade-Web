@@ -1,0 +1,17 @@
+{
+    "agent_name": "hot_money_agent",
+    "trigger_time": "2025-09-01 10:36:09",
+    "source_list": [
+        "data_source.hot_money_akshare.HotMoneyAkshare"
+    ],
+    "bias_goal": "",
+    "context_string": "Documents:\nTitle: 20250829:热钱市场数据汇总\nPublish Time: 2025-09-01 10:36:09\nContent: 分析失败: Error code: 402 - {'error': {'message': 'Insufficient Balance', 'type': 'unknown_error', 'param': None, 'code': 'invalid_request_error'}}\n",
+    "references": [],
+    "batch_summaries": [
+        {
+            "batch_id": 1,
+            "summary": "Title: 20250829:热钱市场数据汇总\nPublish Time: 2025-09-01 10:36:09\nContent: 分析失败: Error code: 402 - {'error': {'message': 'Insufficient Balance', 'type': 'unknown_error', 'param': None, 'code': 'invalid_request_error'}}\n",
+            "references": []
+        }
+    ]
+}
